@@ -11,9 +11,9 @@ Based in Burkina Faso 🇧🇫
 I’m a self-taught full-stack developer with a strong passion for high-tech and continuous learning. I love taking on new challenges, forging efficient solutions, and growing my skills in both frontend and backend development.
 
 I currently work with technologies such as:  
-- **Backend**: Laravel, Node js, Django
+- **Backend**: Laravel, Node js, Django, FastAPI
 - **Frontend**: JavaScript/TypeScript, React, Angular, Vue Js, Tailwind CSS  
-- **Mobile & Tools**: Flutter & Dart, Git (branching strategy), Postman collection, GraphQL schema design  
+- **Mobile & Tools**: Flutter & Dart, React Native, Git, Postman collection, GraphQL schema design, OpenCV, Terrasact, Github Actions
 - **DevOps & Environment**: Fedora, GNOME, Vite, Bash scripting  
 
 ---
