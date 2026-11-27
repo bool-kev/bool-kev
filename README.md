@@ -1,6 +1,6 @@
 # Abdramane NACANABO
 
-### Full-Stack Developer · Business applications & APIs · Ouagadougou, Burkina Faso 🇧🇫
+### Full-Stack Developer · Business applications & APIs · Ouagadougou, Burkina Faso
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abdramane--nacanabo.vercel.app-3f63ad?style=flat-square)](https://abdramane-nacanabo.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdramane%20NACANABO-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdramane-nacanabo-2b4624249/)
@@ -37,7 +37,7 @@ Interesting projects around business applications and APIs, and meaningful open-
 ## I’m Abdramane NACANABO “dark_shadow” (@bool-kev)
 
 ### Full-Stack Developer · Computer Science Student · Tech Enthusiast  
-Based in Burkina Faso 🇧🇫
+Based in Burkina Faso
 
 ---
 
